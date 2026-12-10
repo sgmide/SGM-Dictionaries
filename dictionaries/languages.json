@@ -1,0 +1,64 @@
+{
+  "languages": [
+    {
+      "code": "en-IN",
+      "name": "English",
+      "nativeName": "English",
+      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/en-IN.json"
+    },
+    {
+      "code": "ml-IN",
+      "name": "Malayalam",
+      "nativeName": "മലയാളം",
+      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/ml-IN.json"
+    },
+    {
+      "code": "hi-IN",
+      "name": "Hindi",
+      "nativeName": "हिन्दी",
+      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/hi-IN.json"
+    },
+    {
+      "code": "ta-IN",
+      "name": "Tamil",
+      "nativeName": "தமிழ்",
+      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/ta-IN.json"
+    },
+    {
+      "code": "kn-IN",
+      "name": "Kannada",
+      "nativeName": "ಕನ್ನಡ",
+      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/kn-IN.json"
+    },
+    {
+      "code": "te-IN",
+      "name": "Telugu",
+      "nativeName": "తెలుగు",
+      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/te-IN.json"
+    },
+    {
+      "code": "bn-IN",
+      "name": "Bengali",
+      "nativeName": "বাংলা",
+      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/bn-IN.json"
+    },
+    {
+      "code": "gu-IN",
+      "name": "Gujarati",
+      "nativeName": "ગુજરાતી",
+      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/gu-IN.json"
+    },
+    {
+      "code": "mr-IN",
+      "name": "Marathi",
+      "nativeName": "मराठी",
+      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/mr-IN.json"
+    },
+    {
+      "code": "pa-IN",
+      "name": "Punjabi",
+      "nativeName": "ਪੰਜਾਬੀ",
+      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/pa-IN.json"
+    }
+  ]
+}
