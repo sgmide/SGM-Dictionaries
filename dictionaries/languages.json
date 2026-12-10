@@ -1,10 +1,256 @@
 {
   "languages": [
     {
+      "code": "af",
+      "name": "Afrikaans",
+      "nativeName": "Afrikaans",
+      "downloadUrl": ""
+    },
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "nativeName": "العربية",
+      "downloadUrl": ""
+    },
+    {
+      "code": "az",
+      "name": "Azerbaijani",
+      "nativeName": "Azərbaycanca",
+      "downloadUrl": ""
+    },
+    {
+      "code": "be",
+      "name": "Belarusian",
+      "nativeName": "Беларуская",
+      "downloadUrl": ""
+    },
+    {
+      "code": "bg",
+      "name": "Bulgarian",
+      "nativeName": "Български",
+      "downloadUrl": ""
+    },
+    {
+      "code": "bn",
+      "name": "Bengali",
+      "nativeName": "বাংলা",
+      "downloadUrl": ""
+    },
+    {
+      "code": "bs",
+      "name": "Bosnian",
+      "nativeName": "Bosanski",
+      "downloadUrl": ""
+    },
+    {
+      "code": "ca",
+      "name": "Catalan",
+      "nativeName": "Català",
+      "downloadUrl": ""
+    },
+    {
+      "code": "cs",
+      "name": "Czech",
+      "nativeName": "Čeština",
+      "downloadUrl": ""
+    },
+    {
+      "code": "cy",
+      "name": "Welsh",
+      "nativeName": "Cymraeg",
+      "downloadUrl": ""
+    },
+    {
+      "code": "da",
+      "name": "Danish",
+      "nativeName": "Dansk",
+      "downloadUrl": ""
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "nativeName": "Deutsch",
+      "downloadUrl": ""
+    },
+    {
+      "code": "el",
+      "name": "Greek",
+      "nativeName": "Ελληνικά",
+      "downloadUrl": ""
+    },
+    {
       "code": "en-IN",
-      "name": "English",
+      "name": "English (India)",
       "nativeName": "English",
       "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/en-IN.json"
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "nativeName": "Español",
+      "downloadUrl": ""
+    },
+    {
+      "code": "et",
+      "name": "Estonian",
+      "nativeName": "Eesti",
+      "downloadUrl": ""
+    },
+    {
+      "code": "eu",
+      "name": "Basque",
+      "nativeName": "Euskara",
+      "downloadUrl": ""
+    },
+    {
+      "code": "fa",
+      "name": "Persian",
+      "nativeName": "فارسی",
+      "downloadUrl": ""
+    },
+    {
+      "code": "fi",
+      "name": "Finnish",
+      "nativeName": "Suomi",
+      "downloadUrl": ""
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "nativeName": "Français",
+      "downloadUrl": ""
+    },
+    {
+      "code": "ga",
+      "name": "Irish",
+      "nativeName": "Gaeilge",
+      "downloadUrl": ""
+    },
+    {
+      "code": "gl",
+      "name": "Galician",
+      "nativeName": "Galego",
+      "downloadUrl": ""
+    },
+    {
+      "code": "gu",
+      "name": "Gujarati",
+      "nativeName": "ગુજરાતી",
+      "downloadUrl": ""
+    },
+    {
+      "code": "he",
+      "name": "Hebrew",
+      "nativeName": "עברית",
+      "downloadUrl": ""
+    },
+    {
+      "code": "hi",
+      "name": "Hindi",
+      "nativeName": "हिन्दी",
+      "downloadUrl": ""
+    },
+    {
+      "code": "hr",
+      "name": "Croatian",
+      "nativeName": "Hrvatski",
+      "downloadUrl": ""
+    },
+    {
+      "code": "hu",
+      "name": "Hungarian",
+      "nativeName": "Magyar",
+      "downloadUrl": ""
+    },
+    {
+      "code": "hy",
+      "name": "Armenian",
+      "nativeName": "Հայերեն",
+      "downloadUrl": ""
+    },
+    {
+      "code": "id",
+      "name": "Indonesian",
+      "nativeName": "Bahasa Indonesia",
+      "downloadUrl": ""
+    },
+    {
+      "code": "is",
+      "name": "Icelandic",
+      "nativeName": "Íslenska",
+      "downloadUrl": ""
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "nativeName": "Italiano",
+      "downloadUrl": ""
+    },
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "nativeName": "日本語",
+      "downloadUrl": ""
+    },
+    {
+      "code": "jv",
+      "name": "Javanese",
+      "nativeName": "Basa Jawa",
+      "downloadUrl": ""
+    },
+    {
+      "code": "ka",
+      "name": "Georgian",
+      "nativeName": "ქართული",
+      "downloadUrl": ""
+    },
+    {
+      "code": "kk",
+      "name": "Kazakh",
+      "nativeName": "Қазақша",
+      "downloadUrl": ""
+    },
+    {
+      "code": "km",
+      "name": "Khmer",
+      "nativeName": "ភាសាខ្មែរ",
+      "downloadUrl": ""
+    },
+    {
+      "code": "kn",
+      "name": "Kannada",
+      "nativeName": "ಕನ್ನಡ",
+      "downloadUrl": ""
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "nativeName": "한국어",
+      "downloadUrl": ""
+    },
+    {
+      "code": "lo",
+      "name": "Lao",
+      "nativeName": "ລາວ",
+      "downloadUrl": ""
+    },
+    {
+      "code": "lt",
+      "name": "Lithuanian",
+      "nativeName": "Lietuvių",
+      "downloadUrl": ""
+    },
+    {
+      "code": "lv",
+      "name": "Latvian",
+      "nativeName": "Latviešu",
+      "downloadUrl": ""
+    },
+    {
+      "code": "mk",
+      "name": "Macedonian",
+      "nativeName": "Македонски",
+      "downloadUrl": ""
     },
     {
       "code": "ml-IN",
@@ -13,10 +259,118 @@
       "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/ml-IN.json"
     },
     {
-      "code": "hi-IN",
-      "name": "Hindi",
-      "nativeName": "हिन्दी",
-      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/hi-IN.json"
+      "code": "mn",
+      "name": "Mongolian",
+      "nativeName": "Монгол",
+      "downloadUrl": ""
+    },
+    {
+      "code": "mr",
+      "name": "Marathi",
+      "nativeName": "मराठी",
+      "downloadUrl": ""
+    },
+    {
+      "code": "ms",
+      "name": "Malay",
+      "nativeName": "Bahasa Melayu",
+      "downloadUrl": ""
+    },
+    {
+      "code": "my",
+      "name": "Burmese",
+      "nativeName": "မြန်မာ",
+      "downloadUrl": ""
+    },
+    {
+      "code": "ne",
+      "name": "Nepali",
+      "nativeName": "नेपाली",
+      "downloadUrl": ""
+    },
+    {
+      "code": "nl",
+      "name": "Dutch",
+      "nativeName": "Nederlands",
+      "downloadUrl": ""
+    },
+    {
+      "code": "no",
+      "name": "Norwegian",
+      "nativeName": "Norsk",
+      "downloadUrl": ""
+    },
+    {
+      "code": "pa",
+      "name": "Punjabi",
+      "nativeName": "ਪੰਜਾਬੀ",
+      "downloadUrl": ""
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "nativeName": "Polski",
+      "downloadUrl": ""
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese",
+      "nativeName": "Português",
+      "downloadUrl": ""
+    },
+    {
+      "code": "ro",
+      "name": "Romanian",
+      "nativeName": "Română",
+      "downloadUrl": ""
+    },
+    {
+      "code": "ru",
+      "name": "Russian",
+      "nativeName": "Русский",
+      "downloadUrl": ""
+    },
+    {
+      "code": "si",
+      "name": "Sinhala",
+      "nativeName": "සිංහල",
+      "downloadUrl": ""
+    },
+    {
+      "code": "sk",
+      "name": "Slovak",
+      "nativeName": "Slovenčina",
+      "downloadUrl": ""
+    },
+    {
+      "code": "sl",
+      "name": "Slovenian",
+      "nativeName": "Slovenščina",
+      "downloadUrl": ""
+    },
+    {
+      "code": "sq",
+      "name": "Albanian",
+      "nativeName": "Shqip",
+      "downloadUrl": ""
+    },
+    {
+      "code": "sr",
+      "name": "Serbian",
+      "nativeName": "Српски",
+      "downloadUrl": ""
+    },
+    {
+      "code": "sv",
+      "name": "Swedish",
+      "nativeName": "Svenska",
+      "downloadUrl": ""
+    },
+    {
+      "code": "sw",
+      "name": "Swahili",
+      "nativeName": "Kiswahili",
+      "downloadUrl": ""
     },
     {
       "code": "ta-IN",
@@ -25,40 +379,52 @@
       "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/ta-IN.json"
     },
     {
-      "code": "kn-IN",
-      "name": "Kannada",
-      "nativeName": "ಕನ್ನಡ",
-      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/kn-IN.json"
-    },
-    {
-      "code": "te-IN",
+      "code": "te",
       "name": "Telugu",
       "nativeName": "తెలుగు",
-      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/te-IN.json"
+      "downloadUrl": ""
     },
     {
-      "code": "bn-IN",
-      "name": "Bengali",
-      "nativeName": "বাংলা",
-      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/bn-IN.json"
+      "code": "th",
+      "name": "Thai",
+      "nativeName": "ไทย",
+      "downloadUrl": ""
     },
     {
-      "code": "gu-IN",
-      "name": "Gujarati",
-      "nativeName": "ગુજરાતી",
-      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/gu-IN.json"
+      "code": "tr",
+      "name": "Turkish",
+      "nativeName": "Türkçe",
+      "downloadUrl": ""
     },
     {
-      "code": "mr-IN",
-      "name": "Marathi",
-      "nativeName": "मराठी",
-      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/mr-IN.json"
+      "code": "uk",
+      "name": "Ukrainian",
+      "nativeName": "Українська",
+      "downloadUrl": ""
     },
     {
-      "code": "pa-IN",
-      "name": "Punjabi",
-      "nativeName": "ਪੰਜਾਬੀ",
-      "downloadUrl": "https://raw.githubusercontent.com/sgmide/SGM-Dictionaries/main/dictionaries/pa-IN.json"
+      "code": "ur",
+      "name": "Urdu",
+      "nativeName": "اردو",
+      "downloadUrl": ""
+    },
+    {
+      "code": "uz",
+      "name": "Uzbek",
+      "nativeName": "O‘zbek",
+      "downloadUrl": ""
+    },
+    {
+      "code": "vi",
+      "name": "Vietnamese",
+      "nativeName": "Tiếng Việt",
+      "downloadUrl": ""
+    },
+    {
+      "code": "zh",
+      "name": "Chinese",
+      "nativeName": "中文",
+      "downloadUrl": ""
     }
   ]
 }
